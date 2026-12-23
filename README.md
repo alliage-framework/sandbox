@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved.** Alliage is now developed in a single repository,
+> [alliage-framework/framework](https://github.com/alliage-framework/framework): this package is in [`packages/sandbox`](https://github.com/alliage-framework/framework/tree/beta/packages/sandbox).
+> This repository is archived and no longer maintained. Please open issues and pull requests there.
+
 # @alliage/sandbox
 
 Tool to perform integration tests on an Alliage application.
